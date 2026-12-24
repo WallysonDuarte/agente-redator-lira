@@ -1,14 +1,44 @@
 # Instalar o agente Lira
 
-Este agente é um conjunto de arquivos markdown: uma definição (`AGENT.md`) e várias skills
-(`skills/<slug>/SKILL.md`). Funciona em qualquer CLI de agente; o que muda é onde os
-arquivos são colocados.
+Este agente é um conjunto de arquivos markdown: uma definição (`AGENT.md`) e as skills que ele
+referencia, cada uma no próprio repositório `skill-<skill>` (`SKILL.md`). Funciona em qualquer CLI
+de agente; o que muda é onde os arquivos são colocados.
 
 ## 1. Clonar
 
 ```bash
 git clone https://github.com/WallysonDuarte/agente-redator-lira.git
 cd agente-redator-lira
+
+# skills referenciadas pelo agente
+mkdir -p skills
+git clone https://github.com/WallysonDuarte/skill-artigo-de-blog.git skills/artigo-de-blog
+git clone https://github.com/WallysonDuarte/skill-copywriting.git skills/copywriting
+git clone https://github.com/WallysonDuarte/skill-pecas-para-redes.git skills/pecas-para-redes
+git clone https://github.com/WallysonDuarte/skill-sequencias-de-mensagem.git skills/sequencias-de-mensagem
+git clone https://github.com/WallysonDuarte/skill-tom-de-voz.git skills/tom-de-voz
+git clone https://github.com/WallysonDuarte/skill-admin-tema-negocio.git skills/admin-tema-negocio
+git clone https://github.com/WallysonDuarte/skill-blueprint-da-atividade.git skills/blueprint-da-atividade
+git clone https://github.com/WallysonDuarte/skill-casos-de-uso.git skills/casos-de-uso
+git clone https://github.com/WallysonDuarte/skill-catalogo-landingpage.git skills/catalogo-landingpage
+git clone https://github.com/WallysonDuarte/skill-checklist-da-atividade.git skills/checklist-da-atividade
+git clone https://github.com/WallysonDuarte/skill-checklist-de-atividades.git skills/checklist-de-atividades
+git clone https://github.com/WallysonDuarte/skill-consulta-de-documentacao-oficial.git skills/consulta-de-documentacao-oficial
+git clone https://github.com/WallysonDuarte/skill-contrato-front-back.git skills/contrato-front-back
+git clone https://github.com/WallysonDuarte/skill-deploy-seguro.git skills/deploy-seguro
+git clone https://github.com/WallysonDuarte/skill-economia-de-tokens.git skills/economia-de-tokens
+git clone https://github.com/WallysonDuarte/skill-gerar-imagem-gratis-codex.git skills/gerar-imagem-gratis-codex
+git clone https://github.com/WallysonDuarte/skill-memoria-e-historico.git skills/memoria-e-historico
+git clone https://github.com/WallysonDuarte/skill-migracao-canario.git skills/migracao-canario
+git clone https://github.com/WallysonDuarte/skill-nginx-vhost-seguro.git skills/nginx-vhost-seguro
+git clone https://github.com/WallysonDuarte/skill-padrao-de-projeto.git skills/padrao-de-projeto
+git clone https://github.com/WallysonDuarte/skill-padrao-frontend.git skills/padrao-frontend
+git clone https://github.com/WallysonDuarte/skill-revisao-pre-pr.git skills/revisao-pre-pr
+git clone https://github.com/WallysonDuarte/skill-seguranca-login.git skills/seguranca-login
+git clone https://github.com/WallysonDuarte/skill-seguranca-servidor.git skills/seguranca-servidor
+git clone https://github.com/WallysonDuarte/skill-seo-para-buscadores-com-ia.git skills/seo-para-buscadores-com-ia
+git clone https://github.com/WallysonDuarte/skill-tarefas-utf8.git skills/tarefas-utf8
+git clone https://github.com/WallysonDuarte/skill-teste-no-sistema.git skills/teste-no-sistema
 ```
 
 ## 2. Instalar a CLI e carregar o agente
