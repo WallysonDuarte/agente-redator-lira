@@ -8,7 +8,7 @@
 
 **Escreve o que precisa ser lido: artigo, pagina de venda, mensagem e roteiro — com estrutura antes do texto e revisao antes da publicacao.**
 
-![Skills](https://img.shields.io/badge/skills-5-f0932b?style=for-the-badge)
+![Skills](https://img.shields.io/badge/skills-27-f0932b?style=for-the-badge)
 ![CLIs](https://img.shields.io/badge/CLIs-8-2980b9?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/pt--BR-nativo-1abc9c?style=for-the-badge)
 
@@ -35,6 +35,28 @@
 | [`pecas-para-redes`](skills/pecas-para-redes/SKILL.md) | Pecas para redes sociais | Produzir sequencias, textos e roteiros adaptados ao formato nativo de cada plataforma. |
 | [`sequencias-de-mensagem`](skills/sequencias-de-mensagem/SKILL.md) | Sequencias de mensagem | Escrever series de e-mail e mensagem com objetivo por peca, progressao logica e respeito ao destinatario. |
 | [`tom-de-voz`](skills/tom-de-voz/SKILL.md) | Tom de voz e revisao | Manter voz consistente entre canais e revisar com roteiro objetivo antes de publicar. |
+| [`admin-tema-negocio`](skills/admin-tema-negocio/SKILL.md) | Admin com o tema do negócio (cores primária/secundária no cadastro) | Admin multi-tenant sem cor de marca fixa - cores primária e secundária do negócio no portfolio, variáveis CSS sempre com fallback, themeColor() para canvas/Chart.js/Leaflet, applyBrandTheme no TenantService, gravar as duas cores no cadastro de cliente novo. Use em admin frontend multi-tenant, cores, tema, portfolio, gráficos do admin. |
+| [`blueprint-da-atividade`](skills/blueprint-da-atividade/SKILL.md) | Blueprint da atividade | Documento obrigatório ANTES de executar qualquer atividade (código, correção, análise, laudo, configuração): o que será feito, decisões, arquivos afetados, riscos. Atualizado no fim com resultado, commits, testes e lições. |
+| [`casos-de-uso`](skills/casos-de-uso/SKILL.md) | Casos de uso da atividade | Escrever no mínimo 5 casos de uso (caminho feliz, limites e erros) antes de executar a atividade, e usá-los como roteiro do teste no sistema. |
+| [`catalogo-landingpage`](skills/catalogo-landingpage/SKILL.md) | Site público de catálogo (área do cliente + PWA + carrinho + filtros no celular) | Padrão obrigatório de site público de catálogo (05.*.landingpage) que vende ou recebe pedidos pelo AutoVendedor - área do cliente com JWT/OTP, PWA, carrinho com cart-session, filtros no celular, constantes por site, contrato public-chat do backend e as 7 regras aprendidas (Astro :global, dropdown no viewport, ?v= de cache, focusout, CSP estrita, Playwright no celular, permissão de commit em cliente externo). Use em site de catálogo, AutoVendedor, área do cliente, PWA, carrinho, landing page de loja. |
+| [`checklist-da-atividade`](skills/checklist-da-atividade/SKILL.md) | Checklist da atividade | Lista de cada arquivo/componente a criar ou alterar e de cada passo de entrega, escrita antes de executar e marcada item a item ao concluir. |
+| [`checklist-de-atividades`](skills/checklist-de-atividades/SKILL.md) | Checklist de atividades (todo agente) | Manter o checklist de atividades em andamento e pendentes do agente, separado por projeto, sempre atualizado durante o trabalho. |
+| [`consulta-de-documentacao-oficial`](skills/consulta-de-documentacao-oficial/SKILL.md) | Consulta de documentação oficial da versão instalada | Antes de usar a API de uma biblioteca ou framework, confirma a versão instalada no projeto (package.json, csproj, lock) e consulta a documentação oficial dessa versão (site oficial, changelog, guia de migração, tipos instalados), registrando a fonte. Nunca confia na memória do modelo. Sem serviço externo de terceiros. Use antes de codar com Angular, .NET, Playwright, SDKs e qualquer dependência. |
+| [`contrato-front-back`](skills/contrato-front-back/SKILL.md) | Contrato frontend-backend | Auditoria obrigatória do contrato entre service Angular e controller .NET - nomes de query params, filtro no repositório, paths do ApiService, singular/plural pela [Route], body igual ao DTO, campos reais da entidade, datetime-local e fuso de Brasília, paths de exportação. Use ao criar ou alterar service Angular que chama a API, DTO, controller ou rota. |
+| [`deploy-seguro`](skills/deploy-seguro/SKILL.md) | Deploy seguro | Deploy em servidor sem destruir nada - script remoto seguro (aspas simples, set -eu, validação de variável), backup verificado, destino conferido no NGINX, limpeza com find -delete que preserva appsettings/.env/vault/logs, fluxos .NET e Angular, auditoria pós-deploy e higiene de publish/tar/secrets. Use em deploy, publicar, subir para o servidor, scp, tar, ssh, find -delete, rsync, NGINX root. |
+| [`economia-de-tokens`](skills/economia-de-tokens/SKILL.md) | Economia de tokens e comunicação mínima | Economia de tokens e comunicação mínima - modelo por complexidade (Haiku, Sonnet, Fable), identificar o modelo na primeira linha, leitura cirúrgica com Grep/Glob antes e Read com offset/limit, exemplos OK e RUIM, modo caveman durante a execução. Use ao ler arquivo grande, escolher modelo de subagente, ou sempre que a resposta puder ficar mais curta. |
+| [`gerar-imagem-gratis-codex`](skills/gerar-imagem-gratis-codex/SKILL.md) | Gerar imagens com Codex | Gera imagens raster com o Codex image_gen para qualquer projeto, salva saídas em caminhos determinísticos, valida dimensões e conteúdo, registra manifesto e retoma lotes com checkpoint. Use quando o usuário pedir imagens, ilustrações, capas, páginas de atividades ou variações visuais. Não use para vídeo. |
+| [`memoria-e-historico`](skills/memoria-e-historico/SKILL.md) | Memory e history | Como ler, aplicar e atualizar o memory do projeto, o history e o memory do agente - leitura completa no início, o que vai no memory e o que vai no history, salvar na hora, credencial só por referência, modelo do bloco de history, checklist de aprendizado, limite de 300 linhas. Use no início e no fim de toda atividade, ao salvar memory, ao registrar history e ao achar segredo no memory. |
+| [`migracao-canario`](skills/migracao-canario/SKILL.md) | Migração com canário | Regra do canário para migração de dados e mudança de comportamento - aplicar em 1 registro de baixo risco, esperar, validar e só então em massa, com backup antes, worker parado e ordinais reais de enum. Use em updateMany, $set em massa, migração, reprocessar registros, mudar enum ou tipo persistido, reset em massa de senha/token, rotação de chave, limpeza de dados de QA. |
+| [`nginx-vhost-seguro`](skills/nginx-vhost-seguro/SKILL.md) | Vhost NGINX seguro | Vhost NGINX novo ou subdomínio novo com segurança desde o primeiro deploy - CSP com connect-src para a API, Cloudflare Insights, symlink de sites-enabled, 7 headers obrigatórios, hash sha256 em vez de unsafe-inline, vhost de API com proxy_hide_header, diff com o vhost de referência, redirect 80 por regex, Swagger só em desenvolvimento, conferência com curl -sI. Use em vhost novo, subdomínio, white-label, CSP, headers de segurança. |
+| [`padrao-de-projeto`](skills/padrao-de-projeto/SKILL.md) | Padrão de projeto (pastas e repositórios) | Padrão de pastas e repositórios de projeto - nomes NN.<projeto>.<componente>, o que vai em cada pasta, organização da 00.documentation, proibições na raiz, raiz sem git, .claude/, mídia acima de 50 MB fora do git, referências antes de renomear, registro no index.html do SoftwareHub e onde ficam testes, evidências e checklists. Use ao criar projeto, criar repositório, mover ou renomear pasta, organizar arquivos fora do lugar. |
+| [`padrao-frontend`](skills/padrao-frontend/SKILL.md) | Padrão de frontend | Padrões obrigatórios de frontend Angular - favicon e index.html, modais, StorageService criptografado, padrão de login, medidor de senha, máscaras, maxlength, CSS consistente, auth.guard com expiração real, interceptor de 401, fileReplacements, toast por layout, zoneless (NG0908), segurança do admin e testes E2E Playwright por tela. Use em tela nova, formulário, login, modal, guard, interceptor, angular.json, admin frontend. |
+| [`revisao-pre-pr`](skills/revisao-pre-pr/SKILL.md) | Revisão pré-PR por lentes | Revisão obrigatória antes de commit final, PR ou entrega, feita por subagente com contexto novo, usando lentes escolhidas pelo risco do diff. Somente leitura. |
+| [`seguranca-login`](skills/seguranca-login/SKILL.md) | Segurança de cadastro e login (regra 0000) | Regra 0000 de segurança de cadastro e login - validação de CPF/CNPJ/telefone/e-mail, unicidade, ativação dupla por e-mail e WhatsApp, CAPTCHA após 3 falhas, bloqueio de 30 min após 5, mensagem neutra, tabelas login_attempts e activation_tokens. Use em cadastro, login, ativação de conta, CAPTCHA, recuperação de senha, rate limit de autenticação. |
+| [`seguranca-servidor`](skills/seguranca-servidor/SKILL.md) | Segurança de servidor, segredos e git | Segurança de servidor, firewall, segredos e git - nunca abrir porta, iptables sem derrubar Docker, whitelist, Cloudflare, Mongo local, arquivos sensíveis no servidor, pasta de secrets, arquivos proibidos no git e .gitignore modelo, auditoria de segurança de projeto novo, WAHA, watcher/terminais e guarda do ffmpeg. Use em firewall, iptables, UFW, porta, SSH, IP, Cloudflare, .gitignore, commit de config, auditoria de segurança, matar processo, WAHA. |
+| [`seo-para-buscadores-com-ia`](skills/seo-para-buscadores-com-ia/SKILL.md) | SEO para buscadores com IA | Faz um site aparecer e ser citado nas respostas de buscadores com IA (ChatGPT, Perplexity, Gemini, Google AI Overviews) - dados estruturados, conteúdo citável, llms.txt, robots.txt para robôs de IA e medição mensal de citação. Use em AI SEO, GEO, AEO, "aparecer no ChatGPT", llms.txt, robôs de IA, AI Overview. |
+| [`tarefas-utf8`](skills/tarefas-utf8/SKILL.md) | Tarefas via HTTP: UTF-8 de ponta a ponta (regra -499999) | Criar ou atualizar tarefa por HTTP preservando UTF-8 de ponta a ponta - serialização explícita, transporte seguro (curl --data-binary @arquivo), proibição de curl -d com acento, subprocess com encoding, servidor rejeitando UTF-8 inválido com 400, leitura de volta e os 4 casos de validação. Use ao criar ou atualizar tarefa via HTTP, mexer no watcher, no endpoint de tarefas ou em prompt que manda criar tarefa. |
+| [`teste-no-sistema`](skills/teste-no-sistema/SKILL.md) | Teste no sistema | Prova obrigatória de que o desenvolvimento funciona de verdade antes de dizer que terminou - build de produção 0 erros, testes automatizados, uso real da tela/endpoint com evidência e regressão. |
 
 Cada skill é um arquivo markdown autocontido (`skills/<slug>/SKILL.md`): pode ser instalada
 isolada, sem o resto do repositório.
@@ -80,7 +102,29 @@ agente-redator-lira/
 │   ├── copywriting/SKILL.md
 │   ├── pecas-para-redes/SKILL.md
 │   ├── sequencias-de-mensagem/SKILL.md
-│   └── tom-de-voz/SKILL.md
+│   ├── tom-de-voz/SKILL.md
+│   ├── admin-tema-negocio/SKILL.md
+│   ├── blueprint-da-atividade/SKILL.md
+│   ├── casos-de-uso/SKILL.md
+│   ├── catalogo-landingpage/SKILL.md
+│   ├── checklist-da-atividade/SKILL.md
+│   ├── checklist-de-atividades/SKILL.md
+│   ├── consulta-de-documentacao-oficial/SKILL.md
+│   ├── contrato-front-back/SKILL.md
+│   ├── deploy-seguro/SKILL.md
+│   ├── economia-de-tokens/SKILL.md
+│   ├── gerar-imagem-gratis-codex/SKILL.md
+│   ├── memoria-e-historico/SKILL.md
+│   ├── migracao-canario/SKILL.md
+│   ├── nginx-vhost-seguro/SKILL.md
+│   ├── padrao-de-projeto/SKILL.md
+│   ├── padrao-frontend/SKILL.md
+│   ├── revisao-pre-pr/SKILL.md
+│   ├── seguranca-login/SKILL.md
+│   ├── seguranca-servidor/SKILL.md
+│   ├── seo-para-buscadores-com-ia/SKILL.md
+│   ├── tarefas-utf8/SKILL.md
+│   └── teste-no-sistema/SKILL.md
 ├── install/README.md        instalação nas 8 CLIs
 └── assets/portrait.png
 ```
