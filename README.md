@@ -28,7 +28,7 @@
 
 ## Skills
 
-| Skill | Titulo | O que resolve |
+| Skill | Título | O que resolve |
 |---|---|---|
 | [`artigo-de-blog`](skills/artigo-de-blog/SKILL.md) | Artigo de blog | Escrever artigo com estrutura de busca, profundidade real e formatacao pronta para publicacao. |
 | [`copywriting`](skills/copywriting/SKILL.md) | Copywriting persuasivo | Escrever pagina e peca de conversao com estrutura de persuasao, objecoes respondidas e chamada unica. |
@@ -36,25 +36,25 @@
 | [`sequencias-de-mensagem`](skills/sequencias-de-mensagem/SKILL.md) | Sequencias de mensagem | Escrever series de e-mail e mensagem com objetivo por peca, progressao logica e respeito ao destinatario. |
 | [`tom-de-voz`](skills/tom-de-voz/SKILL.md) | Tom de voz e revisao | Manter voz consistente entre canais e revisar com roteiro objetivo antes de publicar. |
 
-Cada skill e um arquivo markdown autocontido (`skills/<slug>/SKILL.md`): pode ser instalada
-isolada, sem o resto do repositorio.
+Cada skill é um arquivo markdown autocontido (`skills/<slug>/SKILL.md`): pode ser instalada
+isolada, sem o resto do repositório.
 
 ---
 
-## Instalacao rapida
+## Instalação rápida
 
 ```bash
-git clone https://github.com/WallysonDuarte/agente-lira.git
-cd agente-lira
+git clone https://github.com/WallysonDuarte/agente-redator-lira.git
+cd agente-redator-lira
 
 # Claude Code — skills nativas
 cp -r skills/* ~/.claude/skills/
 
-# Qualquer outra CLI — arquivo unico de instrucao
+# Qualquer outra CLI — arquivo único de instrução
 cat AGENT.md skills/*/SKILL.md > AGENTS.md
 ```
 
-| CLI | Instalacao (Windows / PowerShell) | Onde colocar as skills | Rodar |
+| CLI | Instalação (Windows / PowerShell) | Onde colocar as skills | Rodar |
 |---|---|---|---|
 | **Claude Code** | `irm https://claude.ai/install.ps1 \| iex` | `~/.claude/skills/` | `claude -p "<pedido>"` |
 | **Codex** | `irm https://chatgpt.com/codex/install.ps1 \| iex` | `AGENTS.md na raiz do projeto` | `codex exec --skip-git-repo-check "<pedido>"` |
@@ -72,16 +72,16 @@ Passo a passo por CLI, incluindo macOS/Linux: **[install/README.md](install/READ
 ## Estrutura
 
 ```
-agente-lira/
-├── AGENT.md                 definicao canonica do agente
-├── .agent/agent.json        metadados legiveis por maquina
+agente-redator-lira/
+├── AGENT.md                 definição canônica do agente
+├── .agent/agent.json        metadados legíveis por máquina
 ├── skills/
 │   ├── artigo-de-blog/SKILL.md
 │   ├── copywriting/SKILL.md
 │   ├── pecas-para-redes/SKILL.md
 │   ├── sequencias-de-mensagem/SKILL.md
 │   └── tom-de-voz/SKILL.md
-├── install/README.md        instalacao nas 8 CLIs
+├── install/README.md        instalação nas 8 CLIs
 └── assets/portrait.png
 ```
 
@@ -91,7 +91,7 @@ agente-lira/
 
 Este agente faz parte de um time de 9 agentes especializados:
 
-[![Master](https://img.shields.io/badge/Master-00ff41?style=flat-square)](https://github.com/WallysonDuarte/agente-master) [![Nova](https://img.shields.io/badge/Nova-9b59b6?style=flat-square)](https://github.com/WallysonDuarte/agente-nova) [![Atlas](https://img.shields.io/badge/Atlas-1abc9c?style=flat-square)](https://github.com/WallysonDuarte/agente-atlas) [![Pixel](https://img.shields.io/badge/Pixel-e91e63?style=flat-square)](https://github.com/WallysonDuarte/agente-pixel) [![Forge](https://img.shields.io/badge/Forge-e67e22?style=flat-square)](https://github.com/WallysonDuarte/agente-forge) [![Cipher](https://img.shields.io/badge/Cipher-c0392b?style=flat-square)](https://github.com/WallysonDuarte/agente-cipher) [![Luna](https://img.shields.io/badge/Luna-f39c12?style=flat-square)](https://github.com/WallysonDuarte/agente-luna) [![Lira](https://img.shields.io/badge/Lira-f0932b?style=flat-square)](https://github.com/WallysonDuarte/agente-lira) [![Rank](https://img.shields.io/badge/Rank-2980b9?style=flat-square)](https://github.com/WallysonDuarte/agente-rank)
+[![Master](https://img.shields.io/badge/Master-00ff41?style=flat-square)](https://github.com/WallysonDuarte/agente-desenvolvedor-master) [![Nova](https://img.shields.io/badge/Nova-9b59b6?style=flat-square)](https://github.com/WallysonDuarte/agente-produto-nova) [![Atlas](https://img.shields.io/badge/Atlas-1abc9c?style=flat-square)](https://github.com/WallysonDuarte/agente-testador-atlas) [![Pixel](https://img.shields.io/badge/Pixel-e91e63?style=flat-square)](https://github.com/WallysonDuarte/agente-designer-pixel) [![Forge](https://img.shields.io/badge/Forge-e67e22?style=flat-square)](https://github.com/WallysonDuarte/agente-arquiteto-forge) [![Cipher](https://img.shields.io/badge/Cipher-c0392b?style=flat-square)](https://github.com/WallysonDuarte/agente-seguranca-cipher) [![Luna](https://img.shields.io/badge/Luna-f39c12?style=flat-square)](https://github.com/WallysonDuarte/agente-marketing-luna) [![Lira](https://img.shields.io/badge/Lira-f0932b?style=flat-square)](https://github.com/WallysonDuarte/agente-redator-lira) [![Rank](https://img.shields.io/badge/Rank-2980b9?style=flat-square)](https://github.com/WallysonDuarte/agente-seo-rank)
 
 [![Hub](https://img.shields.io/badge/ver%20o%20time%20completo-f0932b?style=for-the-badge)](https://github.com/WallysonDuarte/softwarehub-agentes)
 
@@ -101,8 +101,8 @@ Este agente faz parte de um time de 9 agentes especializados:
 
 ## Apoie este trabalho
 
-Os 9 agentes sao mantidos de forma independente e publicados abertamente.
-Se este material te poupou tempo, voce pode retribuir com um cafe:
+Os 9 agentes são mantidos de forma independente e publicados abertamente.
+Se este material te poupou tempo, você pode retribuir com um café:
 
 <a href="https://buy.stripe.com/bJefZi3wJ4JH18WeuEgA800">
 <img src="https://img.shields.io/badge/Apoie--me-R$%2010-f0932b?style=for-the-badge&logo=stripe&logoColor=white" alt="Apoie-me com R$ 10" />
